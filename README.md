@@ -54,8 +54,8 @@ Single-file browser app providing real-time transcription via multiple AI engine
 ## GitHub Stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=moyshiginzburg&show_icons=true&theme=default&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moyshiginzburg&layout=compact&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=moyshiginzburg&show_icons=true&theme=default&hide_border=true&count_private=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moyshiginzburg&layout=compact&hide_border=true&count_private=true" height="160" />
 </p>
 
 ---
