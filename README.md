@@ -28,14 +28,14 @@ B.Sc. Computer Science student at the Open University of Israel.
 ## Projects
 
 ### 👗 [Dress Rental ERP](https://github.com/moyshiginzburg/dress-rental-business-management)
-Full-stack self-hosted ERP for a dress rental business — customers, orders, inventory, digital agreements (WhatsApp → PDF), AI receipt scanning via Gemini Vision, Google Calendar sync, and automatic hourly backup to Drive. Deployed via Docker + Tailscale Funnel with a cron-based auto-update pipeline.  
-`Next.js` `Node.js` `SQLite` `Docker` `Google Apps Script` `TypeScript`
+Full-stack ERP for a dress rental business — customers, orders, inventory, digital agreements (WhatsApp → PDF), AI receipt scanning via Gemini Vision, Google Calendar sync, automatic hourly backup to Drive, and real-time Telegram error reporting. Deployed via Vercel (frontend) and a Linux VPS via pm2 & nginx (backend), with a cron-based auto-update pipeline.  
+`Next.js` `Node.js` `Express.js` `SQLite` `Vercel` `Google Apps Script` `TypeScript`
 
 ---
 
 ### 🎙️ [podcast-to-drive](https://github.com/moyshiginzburg/podcast-to-drive)
-Serverless podcast subscriber that auto-downloads episodes directly to a user's Google Drive — runs entirely inside their own Google account, no app install required. Engineered a custom HTTP Range–based chunking algorithm to work around Google Apps Script's 50 MB execution limit.  
-`Google Apps Script` `JavaScript` `RSS` `HTTP Range`
+Serverless podcast subscriber that auto-downloads episodes directly to a user's Google Drive — runs entirely inside their own Google account, no app install required.  
+`Google Apps Script` `JavaScript` `RSS`
 
 ---
 
@@ -43,13 +43,7 @@ Serverless podcast subscriber that auto-downloads episodes directly to a user's 
 GAS utility that downloads files, folders, webpages, and HLS streams from the public internet directly into Google Drive — useful for environments where direct device downloads are restricted by network policy.  
 `Google Apps Script` `JavaScript` `HLS` `URLFetch API`
 
----
 
-### 🗣️ [speech-to-text](https://github.com/moyshiginzburg/speech-to-text)
-Single-file browser app providing real-time transcription via multiple AI engines (ElevenLabs, Deepgram, Whisper, and others). Calls provider APIs directly at developer-tier pricing, with multi-provider support via a clean abstraction layer.  
-`HTML` `JavaScript` `REST APIs` `ElevenLabs` `Whisper`
-
----
 
 ## Connect
 
